@@ -1,0 +1,352 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgb(204, 195, 195);
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin: 20px 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.about {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.about h3 {
+    margin-bottom: 10px;
+}
+
+.about p {
+    line-height: 1.6;
+}
+
+.about img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.about Tokyo {
+    background-color: #e0f7fa;
+}
+
+.about Tokyo h3 {
+    color: #00796b;
+}
+
+.about Tokyo p {
+    color: #004d40;
+}
+
+.about Tokyo img {
+    border: 2px solid #004d40;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+.about Tokyo div img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about Tokyo div {
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    color: #00796b;
+}
+
+.about Tokyo div p {
+    color: #004d40;
+    font-size: 1.1em;
+}
+
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about Tokyo div img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.about Tokyo div {
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    color: #00796b;
+}
+
+.about Tokyo div p {
+    color: #004d40;
+    font-size: 1.1em;
+}
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about Tokyo div img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.about Tokyo div {
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    color: #00796b;
+}
+
+.about Tokyo div p {
+    color: #004d40;
+    font-size: 1.1em;
+}
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    color: #00796b;
+}
+
+.about Tokyo div p {
+    color: #004d40;
+    font-size: 1.1em;
+}
+
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about Tokyo div img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.about Tokyo div {
+    background-color: #e0f7fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    color: #00796b;
+}
+
+.about Tokyo div p {
+    color: #004d40;
+    font-size: 1.1em;
+}
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about Tokyo div img {
+    border: 2px solid #004d40;
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about Tokyo div {
+    margin-bottom: 20px;
+}
+
+.about Tokyo div h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.about Tokyo div p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+
+
